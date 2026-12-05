@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>İzo-Pek | Endüstriyel Ambalaj, Separatör ve Kesimli Ürünler, Kayapa Bursa</title>
+<meta name="description" content="İzo-Pek: kasa içi separatörler, kanban cepleri, PP ve metal kasalar, otomotiv için kesimli keçe, sünger ve PE köpük ürünler. Kayapa, Nilüfer / Bursa.">
+<meta name="theme-color" content="#1b2430">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231b2430'/%3E%3Cpath d='M6 16h20M16 6v20' stroke='%23f2b72e' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;700;800&family=Atkinson+Hyperlegible+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eceae4; --paper:#f8f7f3; --ink:#1b2430; --muted:#5b6470; --line:rgb(27 36 48 / .14);
+  --kraft:#b98a55; --kraft-d:#8f6638; --foam:#a9c1d3; --foam-d:#6f8fa8; --signal:#f2b72e; --dark:#1b2430; --dark-2:#253141;
+  --sans:"Host Grotesk",system-ui,sans-serif; --mono:"Atkinson Hyperlegible Mono",ui-monospace,monospace;
+  --pad:clamp(16px,4vw,56px); --max:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+svg{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 12px;z-index:50}
+.skip:focus{left:8px}
+
+header{position:sticky;top:0;z-index:20;background:rgb(236 234 228 / .9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:66px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-.02em;line-height:1}
+.brand svg{width:28px;height:28px}
+.brand small{display:block;font:600 10px var(--mono);letter-spacing:.1em;color:var(--muted);margin-top:3px}
+nav{display:flex;gap:24px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.right{display:flex;align-items:center;gap:10px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{appearance:none;border:0;background:none;font:600 11px var(--mono);padding:6px 9px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border-radius:6px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:background .25s,transform .25s}
+.btn:hover{background:#000;transform:translateY(-2px)}
+.btn.alt{background:var(--signal);color:var(--ink)}
+.btn.alt:hover{background:#ffc944}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+@media (max-width:900px){nav{display:none}}
+@media (max-width:480px){.bar .btn{display:none}}
+
+/* hero */
+.hero{padding:clamp(36px,6vw,84px) 0 clamp(40px,6vw,80px)}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(24px,5vw,64px);align-items:center}
+.eyebrow{display:flex;flex-wrap:wrap;gap:8px 14px;color:var(--muted);margin-bottom:20px}
+.eyebrow span{display:inline-flex;align-items:center;gap:8px}
+.eyebrow span:first-child::before{content:"";width:10px;height:10px;background:var(--signal);border:1.5px solid var(--ink)}
+h1{font-size:clamp(42px,7vw,92px);line-height:.95;letter-spacing:-.045em;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--signal) 62% 92%,transparent 92%)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:31em;margin:24px 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stage{background:var(--paper);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.stage-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);color:var(--muted);flex-wrap:wrap}
+.stage-top strong{color:var(--ink)}
+#crate{width:100%;height:auto;aspect-ratio:520/400}
+.controls{display:grid;gap:12px;padding:14px 16px 16px;border-top:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.row .mono{color:var(--muted);min-width:92px}
+.seg button{appearance:none;border:1px solid var(--line);background:#fff;font:600 12px var(--mono);padding:8px 11px;border-radius:6px;cursor:pointer;color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.note{font-size:14px;color:var(--muted);min-height:1.6em}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+
+/* svg parts */
+.wall{fill:var(--kraft);stroke:var(--kraft-d);stroke-width:2}
+.floor{fill:#d9bf98}
+.strip{fill:#eef2f5;stroke:var(--foam-d);stroke-width:1.5}
+.cell{fill:var(--lining,#cfdde8);transition:fill .5s}
+.part{fill:var(--ink)}
+.part-hi{fill:none;stroke:#fff;stroke-opacity:.35;stroke-width:2}
+.pocket rect.pk{fill:rgb(255 255 255 / .78);stroke:var(--ink);stroke-width:1.5}
+.pocket text{font-family:var(--mono);fill:var(--ink)}
+.dim{font-family:var(--mono);font-size:11px;fill:var(--muted)}
+
+section{padding:clamp(56px,8vw,112px) 0}
+.head{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(16px,4vw,56px);align-items:end;margin-bottom:clamp(28px,4vw,52px)}
+.head .mono{color:var(--muted);margin-bottom:12px;display:block}
+h2{font-size:clamp(32px,4.6vw,58px);line-height:1;letter-spacing:-.035em;font-weight:800}
+.head p{color:var(--muted);max-width:36em}
+@media (max-width:800px){.head{grid-template-columns:1fr}}
+
+/* products */
+.products{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.card{grid-column:span 2;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:12px;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgb(27 36 48 / .1)}
+.card.wide{grid-column:span 3}
+.card svg{width:56px;height:56px}
+.card h3{font-size:22px;letter-spacing:-.02em;line-height:1.15}
+.card p{color:var(--muted);font-size:15.5px}
+.card ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.card li{font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.04em;background:var(--bg);padding:5px 8px;border-radius:4px}
+@media (max-width:980px){.card,.card.wide{grid-column:span 3}}
+@media (max-width:620px){.products{grid-template-columns:1fr}.card,.card.wide{grid-column:auto}}
+
+/* materials */
+.mat{background:var(--dark);color:#e9edf1}
+.mat .head p,.mat .head .mono{color:#a9b4c0}
+.mats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#3a4657;border:1px solid #3a4657;border-radius:8px;overflow:hidden}
+.mats div{background:var(--dark-2);padding:20px 18px;min-height:110px;display:flex;flex-direction:column;justify-content:space-between}
+.mats b{font-size:26px;letter-spacing:-.02em}
+.mats span{font:400 12px var(--mono);color:#a9b4c0;text-transform:uppercase;letter-spacing:.05em}
+.criteria{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.criteria span{border:1px solid #4a586b;border-radius:999px;padding:6px 12px;font-size:14px;color:#cfd7df}
+@media (max-width:700px){.mats{grid-template-columns:repeat(2,1fr)}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.step{border-top:3px solid var(--ink);padding-top:18px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font:600 13px var(--mono);color:var(--muted)}
+.step h3{font-size:21px;margin:8px 0;letter-spacing:-.02em}
+.step p{color:var(--muted);font-size:15.5px}
+.step.on{border-color:var(--signal)}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.fact{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:24px}
+.fact b{display:block;font-size:clamp(36px,4vw,52px);letter-spacing:-.04em;line-height:1;margin-bottom:10px}
+.fact p{color:var(--muted);font-size:15.5px}
+@media (max-width:820px){.why{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--paper);border-top:1px solid var(--line)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px)}
+.c-list{list-style:none;display:grid;gap:0;margin-top:28px}
+.c-list li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.c-list .mono{color:var(--muted);padding-top:3px}
+.c-list a{text-decoration-color:var(--signal);text-decoration-thickness:2px;text-underline-offset:4px;overflow-wrap:anywhere}
+form{display:grid;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:clamp(18px,3vw,30px);align-self:start}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+input,select,textarea{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:6px;padding:11px 12px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.small{font-size:13px;color:var(--muted)}
+@media (max-width:820px){.c-grid,.two{grid-template-columns:1fr}.c-list li{grid-template-columns:1fr;gap:2px}}
+
+footer{background:var(--dark);color:#a9b4c0;padding:36px 0 80px;font-size:14px}
+.f{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#e9edf1}
+.demo{position:fixed;right:12px;bottom:12px;z-index:30;background:var(--signal);color:var(--ink);border:1.5px solid var(--ink);border-radius:4px;padding:6px 10px;font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.1,1),transform .8s cubic-bezier(.2,.7,.1,1)}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="İzo-Pek ana sayfa">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="4" fill="#1b2430"/><path d="M6 16h20M16 6v20" stroke="#f2b72e" stroke-width="3"/></svg>
+      <span>İzo-Pek<small>KAYAPA · BURSA</small></span>
+    </a>
+    <nav aria-label="Ana menü">
+      <a href="#urunler">Ürünler</a><a href="#malzeme">Malzemeler</a><a href="#surec">Süreç</a><a href="#neden">Neden İzo-Pek</a><a href="#iletisim">İletişim</a>
+    </nav>
+    <div class="right">
+      <div class="lang" role="group" aria-label="Dil">
+        <button type="button" data-lang="tr" aria-pressed="true">TR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn" href="#iletisim" data-i18n="ctaTop">Teklif isteyin</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding-top:clamp(36px,6vw,84px)">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow mono"><span data-i18n="eb1">2007'den beri</span><span data-i18n="eb2">Kayapa · Nilüfer / Bursa</span></div>
+      <h1 data-i18n-html="h1">Her parçaya <em>kendi yuvası.</em></h1>
+      <p class="lead" data-i18n="lead">Kasa içi separatörler, kanban cepleri, PP ve metal kasalar; otomotiv için kesimli keçe, sünger ve PE köpük parçalar. Ürününüz hattan müşterinize çizilmeden, karışmadan gider.</p>
+      <div class="cta">
+        <a class="btn alt" href="#iletisim" data-i18n="cta1">Ambalaj projenizi anlatın</a>
+        <a class="btn ghost" href="#urunler" data-i18n="cta2">Ürünleri görün</a>
+      </div>
+    </div>
+
+    <div class="stage reveal" aria-label="Bölmeli kasa planlayıcı">
+      <div class="stage-top mono"><span>Bölme planı · <strong id="gridLbl">4 × 3</strong></span><span>Lot · <strong id="lotLbl">12</strong> adet</span></div>
+      <svg id="crate" viewBox="0 0 520 400" role="img" aria-labelledby="crateT">
+        <title id="crateT">Üstten görünüş: geçmeli bölmeli kasa, parçalar ve kanban cebi</title>
+        <defs>
+          <pattern id="flute" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 3h6" stroke="#a37744" stroke-width="1" opacity=".45"/></pattern>
+        </defs>
+        <rect class="wall" x="40" y="30" width="440" height="300" rx="6"/>
+        <rect x="40" y="30" width="440" height="300" rx="6" fill="url(#flute)"/>
+        <rect class="floor" x="58" y="48" width="404" height="264" rx="2"/>
+        <g id="cells"></g>
+        <g id="parts"></g>
+        <g id="strips"></g>
+        <g class="pocket" id="pocket" transform="translate(0,0)">
+          <rect class="pk" x="190" y="316" width="140" height="58" rx="4"/>
+          <rect x="198" y="324" width="124" height="42" fill="#fff" stroke="#1b2430" stroke-width=".8"/>
+          <text x="206" y="340" font-size="10">KANBAN · İZO-PEK</text>
+          <text x="206" y="358" font-size="13" font-weight="600" id="pkTxt">LOT 12 / KASA</text>
+        </g>
+        <text class="dim" x="40" y="392">Üstten görünüş, ölçeksiz</text>
+        <!-- slot detail -->
+        <g transform="translate(392,350)" aria-hidden="true">
+          <rect x="0" y="0" width="88" height="34" rx="3" fill="#fff" stroke="var(--line)"/>
+          <path d="M8 26h72v-10h-30v-8h-4v8H8z" fill="#eef2f5" stroke="#6f8fa8"/>
+          <g id="slotDown"><path d="M30 2h44v8H50v8h-4v-8H30z" fill="#cfdde8" stroke="#6f8fa8"/></g>
+        </g>
+      </svg>
+      <div class="controls">
+        <div class="row"><span class="mono">Bölme</span>
+          <div class="seg" role="group" aria-label="Bölme düzeni">
+            <button type="button" data-g="3,2" aria-pressed="false">3 × 2</button>
+            <button type="button" data-g="4,3" aria-pressed="true">4 × 3</button>
+            <button type="button" data-g="6,4" aria-pressed="false">6 × 4</button>
+          </div>
+        </div>
+        <div class="row"><span class="mono">Temas yüzeyi</span>
+          <div class="seg" role="group" aria-label="Temas yüzeyi beklentisi">
+            <button type="button" data-s="0" aria-pressed="true">Çizilmesin</button>
+            <button type="button" data-s="1" aria-pressed="false">Toz tutmasın</button>
+            <button type="button" data-s="2" aria-pressed="false">Antistatik</button>
+          </div>
+        </div>
+        <p class="note" id="sNote" aria-live="polite">Hassas yüzeyli parçalar için yumuşak kaplı bölme: parça bölmeye sürtse de iz kalmaz.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="urunler">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="mono">Ürünler</span><h2>Ambalajdan kesimli parçaya.</h2></div>
+      <p>Hazır bir tasarımınız da olabilir, ürüne özel bir çözüm de arıyor olabilirsiniz. İzo-Pek ikisinde de çizimden seri üretime kadar yanınızda.</p>
+    </div>
+    <div class="products">
+      <article class="card wide reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="4" y="12" width="48" height="34" rx="3" fill="none" stroke="#1b2430" stroke-width="2"/><path d="M20 12v34M36 12v34M4 29h48" stroke="#6f8fa8" stroke-width="2"/></svg>
+        <h3>Separatörler</h3>
+        <p>Metal, plastik, PP, oluklu mukavva ya da ahşap kasa ve taşıma arabalarının içi, taşınacak parçaya göre bölümlendirilir. Önce parçanın korunması, sonra lot adedi, montajcının ergonomisi ve kasanın tekrar kullanımı düşünülür.</p>
+        <ul><li>Çizilme</li><li>Toz</li><li>Statik elektrik</li><li>Ergonomi</li></ul>
+      </article>
+      <article class="card wide reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="8" y="10" width="40" height="36" rx="3" fill="none" stroke="#1b2430" stroke-width="2"/><rect x="14" y="18" width="28" height="14" fill="#f2b72e"/><path d="M14 38h20" stroke="#1b2430" stroke-width="2"/></svg>
+        <h3>Kanban cepleri</h3>
+        <p>Etiket cebi ailesinde 80'i aşkın model ve ölçü. Kartvizit cebinden raf etiketine, kasa üstü barkod cebine kadar; yapışkanlı, bağlamalı, klipsli veya mıknatıslı.</p>
+        <ul><li>80+ model</li><li>Yapışkanlı</li><li>Klipsli</li><li>Mıknatıslı</li></ul>
+      </article>
+      <article class="card reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 18h40v22H8z" fill="none" stroke="#1b2430" stroke-width="2"/><circle cx="16" cy="46" r="4" fill="#1b2430"/><circle cx="40" cy="46" r="4" fill="#1b2430"/><path d="M48 18l4-8" stroke="#1b2430" stroke-width="2"/></svg>
+        <h3>Kasalar ve taşıma arabaları</h3>
+        <p>Kendi üretimimiz PP ve metal kasalar, taşıma arabaları. Her ölçüde enjeksiyon plastik kasa ise çözüm ortaklarımız üzerinden.</p>
+        <ul><li>PP</li><li>Metal</li><li>Enjeksiyon kasa</li></ul>
+      </article>
+      <article class="card reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M10 40c6-18 30-18 36 0" fill="none" stroke="#1b2430" stroke-width="2"/><rect x="8" y="40" width="40" height="6" fill="#a9c1d3"/><path d="M28 8v14" stroke="#f2b72e" stroke-width="3"/></svg>
+        <h3>Otomotiv kesimli ürünler</h3>
+        <p>OEM zinciri için keçe, conta, sünger, deri ve PE köpükten kesim ve kesim + birleştirme parçalar. IATF 16949 kalite yönetim sistemi.</p>
+        <ul><li>Keçe</li><li>Conta</li><li>PE köpük</li></ul>
+      </article>
+      <article class="card reveal">
+        <svg viewBox="0 0 56 56" aria-hidden="true"><rect x="10" y="10" width="36" height="36" rx="18" fill="none" stroke="#1b2430" stroke-width="2"/><path d="M18 28h20M28 18v20" stroke="#b98a55" stroke-width="3"/></svg>
+        <h3>Otomotiv dışı sektörler</h3>
+        <p>Beyaz eşya, gıda, denizcilik ve diğer sektörlere ambalaj ve izolasyon ürünleri.</p>
+        <ul><li>Beyaz eşya</li><li>Gıda</li><li>Denizcilik</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mat" id="malzeme">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="mono">Malzemeler</span><h2>Doğru malzeme, her tasarımda yeniden seçilir.</h2></div>
+      <p>Her malzemenin güçlü olduğu bir durum var. Bazen istenen sonuç, birbirinden çok farklı iki malzemenin aynı bölmede birlikte kullanılmasıyla gelir.</p>
+    </div>
+    <div class="mats reveal">
+      <div><b>EVA</b><span>Köpük</span></div>
+      <div><b>PE · EPE</b><span>Polietilen köpük</span></div>
+      <div><b>XLPE</b><span>Çapraz bağlı PE</span></div>
+      <div><b>PP</b><span>Levha, kasa</span></div>
+      <div><b>Evalon</b><span>Kaplama</span></div>
+      <div><b>Tekstil</b><span>Temas yüzeyi</span></div>
+      <div><b>Nonwoven</b><span>Dokusuz yüzey</span></div>
+      <div><b>Keçe · Deri</b><span>Kesimli parça</span></div>
+    </div>
+    <div class="criteria reveal" aria-label="Malzeme seçim kriterleri">
+      <span>İstifleme</span><span>Hacim</span><span>Ağırlık</span><span>İletkenlik</span><span>Yalıtım</span><span>Dayanıklılık</span><span>Tek veya çok kullanım</span>
+    </div>
+  </div>
+</section>
+
+<section id="surec">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="mono">Süreç</span><h2>Parçadan teslim edilen kasaya.</h2></div>
+      <p>Bir bölme tasarımı, parçanın gerçek kullanım koşullarını tanımakla başlar.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Parça ve koşullar</h3><p>Parça ölçüsü, lot adedi, kasanın nerede ve nasıl saklanacağı, kimin yerleştirip kimin alacağı.</p></div>
+      <div class="step reveal"><h3>Malzeme ve temas yüzeyi</h3><p>Çizilme, toz ve statik beklentilerine göre gövde ve temas malzemesi seçimi.</p></div>
+      <div class="step reveal"><h3>Kesim ve birleştirme</h3><p>Kalifiye ekip ve güncel makinelerle kesim; gerekirse kesim + birleştirme.</p></div>
+      <div class="step reveal"><h3>Kasa, bölme, etiket</h3><p>Separatör kasaya oturur, kanban cebi takılır, hatta kullanıma hazır teslim edilir.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="neden" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><span class="mono">Neden İzo-Pek</span><h2>Butik tasarım, seri üretim disiplini.</h2></div>
+      <p>Müşteriye özel tasarım yapabilen, hızlı ve uygun fiyatlı bir tedarikçi ve iş ortağı.</p>
+    </div>
+    <div class="why">
+      <div class="fact reveal"><b>2007</b><p>Nosab'da küçük bir atölyede kuruldu; bugün Kayapa'daki kendi fabrikasında üretiyor.</p></div>
+      <div class="fact reveal"><b>3.500 m²</b><p>Kapalı üretim alanı, yanında 1.000 m² açık alan.</p></div>
+      <div class="fact reveal"><b>IATF 16949</b><p>Otomotiv kalite yönetim sistemi; yurt içi ve yurt dışı müşterilere üretim.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="iletisim">
+  <div class="wrap c-grid">
+    <div class="reveal">
+      <span class="mono" style="color:var(--muted)" data-i18n="cEb">İletişim</span>
+      <h2 data-i18n="cH">Parçanızı anlatın, bölmesini birlikte çizelim.</h2>
+      <ul class="c-list">
+        <li><span class="mono" data-i18n="lTel">Telefon</span><span><a href="tel:+902244436801">+90 224 443 68 01</a> · <a href="tel:+902244436802">443 68 02</a></span></li>
+        <li><span class="mono" data-i18n="lMail">E-posta</span><a href="mailto:info@izo-pek.com">info@izo-pek.com</a></li>
+        <li><span class="mono" data-i18n="lAdr">Adres</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Kayapa%20Mah.%20K%C4%B1rm%C4%B1z%C4%B1%20Cad.%20No%3A16A%20Nil%C3%BCfer%20Bursa%20%C4%B0zo-Pek" target="_blank" rel="noopener">Kayapa Sanayi Bölgesi, Kayapa Mh. Kırmızı (530) Cd. No:16 A, Nilüfer / Bursa</a></li>
+        <li><span class="mono" data-i18n="lHrs">Saatler</span><span data-i18n="hrs">Pazartesi–Cuma 08:30–17:00 · Cumartesi 08:30–13:00</span></li>
+      </ul>
+    </div>
+    <form class="reveal" id="form" novalidate>
+      <div class="two">
+        <label><span data-i18n="fName">Ad soyad</span><input name="ad" autocomplete="name" required></label>
+        <label><span data-i18n="fCo">Firma</span><input name="firma" autocomplete="organization"></label>
+      </div>
+      <div class="two">
+        <label><span data-i18n="fTel">Telefon</span><input name="tel" type="tel" autocomplete="tel"></label>
+        <label><span data-i18n="fNeed">Konu</span>
+          <select name="konu" id="konu">
+            <option>Separatör / bölmeli kasa</option><option>Kanban cebi</option><option>Kasa / taşıma arabası</option><option>Otomotiv kesimli ürün</option><option>Diğer</option>
+          </select>
+        </label>
+      </div>
+      <label><span data-i18n="fMsg">Mesajınız</span><textarea name="mesaj" id="mesaj">Parça:
+Kasa ölçüsü:
+Lot adedi:
+Temas yüzeyi beklentisi: </textarea></label>
+      <button class="btn alt" type="submit" data-i18n="fSend">E-posta taslağı oluştur</button>
+      <p class="small" data-i18n="fNote">Gönder'e bastığınızda e-posta programınız hazır bir taslakla açılır; hiçbir veri bu sayfada saklanmaz.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap f">
+    <span>İzo-Pek İzolasyon Ambalaj Lojistik Plastik Metal San. Tic. Ltd. Şti. · Kayapa, Nilüfer / Bursa</span>
+    <span><a href="mailto:info@izo-pek.com">info@izo-pek.com</a> · <a href="tel:+902244436801">+90 224 443 68 01</a></span>
+  </div>
+</footer>
+<div class="demo" aria-hidden="true">Tasarım önerisi</div>
+
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = s => document.querySelector(s);
+  const X0 = 58, Y0 = 48, W = 404, H = 264;
+  const linings = ['#cfdde8', '#e7e3da', '#e8b9c2'];
+  const notes = [
+    'Hassas yüzeyli parçalar için yumuşak kaplı bölme: parça bölmeye sürtse de iz kalmaz.',
+    'Boyalı ya da temiz kalması gereken parçalar için toz tutmayan temas yüzeyi.',
+    'Elektronik içeren parçalar için statik elektriğe karşı koruyan bölme malzemesi.'
+  ];
+  let cols = 4, rows = 3, run = 0;
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; };
+  const ease = t => 1 - Math.pow(1 - t, 3);
+  const tween = (dur, fn, id) => new Promise(res => {
+    if (reduce) { fn(1); return res(); }
+    const t0 = performance.now();
+    const step = now => { if (id !== run) return res(); const t = Math.min(1, (now - t0) / dur); fn(ease(t)); t < 1 ? requestAnimationFrame(step) : res(); };
+    requestAnimationFrame(step);
+  });
+
+  async function build() {
+    const id = ++run;
+    const cells = $('#cells'), parts = $('#parts'), strips = $('#strips');
+    cells.innerHTML = parts.innerHTML = strips.innerHTML = '';
+    const cw = W / cols, ch = H / rows, t = 6;
+    $('#gridLbl').textContent = `${cols} × ${rows}`;
+    $('#lotLbl').textContent = cols * rows;
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++)
+      el('rect', { class: 'cell', x: X0 + c * cw + 4, y: Y0 + r * ch + 4, width: cw - 8, height: ch - 8, rx: 3 }, cells);
+    const vs = [], hs = [];
+    for (let c = 1; c < cols; c++) vs.push(el('rect', { class: 'strip', x: X0 + c * cw - t / 2, y: Y0, width: t, height: H, opacity: 0 }, strips));
+    for (let r = 1; r < rows; r++) hs.push(el('rect', { class: 'strip', x: X0, y: Y0 + r * ch - t / 2, width: W, height: t, opacity: 0 }, strips));
+    const ps = [];
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+      const g = el('g', { opacity: 0 }, parts);
+      const pw = cw * .56, ph = ch * .5, px = X0 + c * cw + (cw - pw) / 2, py = Y0 + r * ch + (ch - ph) / 2;
+      el('rect', { class: 'part', x: px, y: py, width: pw, height: ph, rx: Math.min(pw, ph) * .25 }, g);
+      el('rect', { class: 'part-hi', x: px + 4, y: py + 4, width: pw - 8, height: ph - 8, rx: Math.min(pw, ph) * .18 }, g);
+      g.dataset.y = 0; ps.push(g);
+    }
+    const pocket = $('#pocket'), slot = $('#slotDown');
+    pocket.setAttribute('transform', 'translate(0,40)'); pocket.setAttribute('opacity', 0);
+    $('#pkTxt').textContent = `LOT 0 / KASA`;
+    // 1: lengthwise strips slide in
+    await tween(600, k => vs.forEach((s, i) => { s.setAttribute('opacity', k); s.setAttribute('transform', `translate(0,${(1 - k) * -60 * (1 + i * .3)})`); }), id);
+    // 2: cross strips drop and interlock (slot detail mates)
+    await tween(700, k => { hs.forEach(s => { s.setAttribute('opacity', k); s.setAttribute('transform', `translate(${(1 - k) * 80},0)`); }); slot.setAttribute('transform', `translate(0,${k * 6})`); }, id);
+    // 3: parts settle into cells
+    for (let i = 0; i < ps.length; i++) {
+      if (id !== run) return;
+      const g = ps[i];
+      tween(380, k => { g.setAttribute('opacity', k); g.setAttribute('transform', `translate(0,${(1 - k) * -18})`); }, id);
+      $('#pkTxt').textContent = `LOT ${i + 1} / KASA`;
+      if (!reduce) await new Promise(r => setTimeout(r, Math.max(40, 420 / ps.length * 3)));
+    }
+    // 4: kanban pocket clips on
+    await tween(500, k => { pocket.setAttribute('opacity', k); pocket.setAttribute('transform', `translate(0,${(1 - k) * 40})`); }, id);
+  }
+
+  document.querySelectorAll('[data-g]').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('[data-g]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    [cols, rows] = b.dataset.g.split(',').map(Number);
+    $('#slotDown').setAttribute('transform', 'translate(0,0)');
+    build();
+  }));
+  document.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('[data-s]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    const s = +b.dataset.s;
+    $('#crate').style.setProperty('--lining', linings[s]);
+    $('#sNote').textContent = lang === 'en' ? notesEn[s] : notes[s];
+    $('#mesaj').value = $('#mesaj').value.replace(/Temas yüzeyi beklentisi:.*$/m, 'Temas yüzeyi beklentisi: ' + b.textContent);
+  }));
+
+  // start when visible
+  const st = document.querySelector('.stage');
+  new IntersectionObserver((en, o) => { if (en[0].isIntersecting) { build(); o.disconnect(); } }, { threshold: .3 }).observe(st);
+
+  // reveal
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(n => io.observe(n));
+  const so = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('on', e.isIntersecting)), { rootMargin: '-45% 0px -45% 0px' });
+  document.querySelectorAll('.step').forEach(n => so.observe(n));
+
+  // TR / EN
+  const notesEn = [
+    'Soft-lined dividers for sensitive surfaces: no marks even if the part rubs the wall.',
+    'Dust-free contact surface for painted or clean-critical parts.',
+    'Divider material that protects electronic parts from static discharge.'
+  ];
+  const en = {
+    ctaTop: 'Request a quote', eb1: 'Since 2007', eb2: 'Kayapa · Nilüfer / Bursa, Türkiye',
+    h1: 'A place for <em>every part.</em>',
+    lead: 'Crate separators, kanban label pockets, PP and metal crates; die-cut felt, foam and PE foam parts for automotive. Your product travels from line to customer without scratches or mix-ups.',
+    cta1: 'Tell us about your packaging', cta2: 'See products',
+    cEb: 'Contact', cH: 'Describe your part, we design its compartment together.',
+    lTel: 'Phone', lMail: 'E-mail', lAdr: 'Address', lHrs: 'Hours', hrs: 'Mon–Fri 08:30–17:00 · Sat 08:30–13:00',
+    fName: 'Full name', fCo: 'Company', fTel: 'Phone', fNeed: 'Topic', fMsg: 'Message', fSend: 'Create e-mail draft',
+    fNote: 'Your e-mail app opens with a ready draft; nothing is stored on this page.'
+  };
+  const tr = {};
+  document.querySelectorAll('[data-i18n]').forEach(n => tr[n.dataset.i18n] = n.textContent);
+  document.querySelectorAll('[data-i18n-html]').forEach(n => tr[n.dataset.i18nHtml] = n.innerHTML);
+  let lang = 'tr';
+  document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => {
+    lang = b.dataset.lang; const d = lang === 'en' ? en : tr;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-lang]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    document.querySelectorAll('[data-i18n]').forEach(n => { if (d[n.dataset.i18n]) n.textContent = d[n.dataset.i18n]; });
+    document.querySelectorAll('[data-i18n-html]').forEach(n => n.innerHTML = d[n.dataset.i18nHtml]);
+    const s = +document.querySelector('[data-s][aria-pressed="true"]').dataset.s;
+    $('#sNote').textContent = lang === 'en' ? notesEn[s] : notes[s];
+  }));
+
+  // form -> mailto
+  $('#form').addEventListener('submit', ev => {
+    ev.preventDefault();
+    const f = new FormData(ev.target);
+    const subject = `Teklif talebi: ${f.get('konu')}${f.get('firma') ? ' · ' + f.get('firma') : ''}`;
+    const body = `Merhaba İzo-Pek,\n\n${f.get('mesaj')}\n\nAd soyad: ${f.get('ad') || ''}\nFirma: ${f.get('firma') || ''}\nTelefon: ${f.get('tel') || ''}\n`;
+    location.href = `mailto:info@izo-pek.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+})();
+</script>
+</body>
+</html>
